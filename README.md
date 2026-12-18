@@ -50,7 +50,7 @@ python stocks.py
 Each run adds one new timestamped CSV file to `data/` and one matching PNG file to `plots/`.
 
 ## Automated runs
-The workflow in `.github/workflows/stocks.yml` runs `stocks.py` on GitHub every Wednesday at 08:00 UTC. It can also be started by hand from the Actions tab of the repository using "Run workflow". The files it creates exist only on the temporary runner and are not saved back to the repository.
+The workflow in `.github/workflows/stocks.yml` runs `stocks.py` on GitHub every Wednesday at 08:00 UTC. GitHub may start scheduled runs later than this when it is busy. The workflow can also be started by hand from the Actions tab of the repository using "Run workflow". The files it creates exist only on the temporary runner and are not saved back to the repository.
 
 ## Repository structure
 - `problems.ipynb`: the notebook containing all the problems and explanations.
